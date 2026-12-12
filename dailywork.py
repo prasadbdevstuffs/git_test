@@ -1,1 +1,1 @@
-print("Hello world,This is daily work")
+print("Hello world,This is daily work completd")
